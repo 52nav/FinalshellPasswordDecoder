@@ -1,0 +1,8 @@
+{
+    "secret_key_list": [
+        {
+            "id": "key_001",
+            "key_data": "LS0tLS1CRUdJTiBPUEVOU1NIIFBSSVZBVEUgS0VZLS0tLS0KdGVzdF9rZXlfZGF0YQotLS0tLUVORCBPUEVOU1NIIFBSSVZBVEUgS0VZLS0tLS0="
+        }
+    ]
+}
