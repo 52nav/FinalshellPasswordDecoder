@@ -17,7 +17,17 @@ header('Content-Type: text/html; charset=utf-8');
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FinalShell 密码解密工具</title>
+    <title>FinalShell 密码解密工具 - 在线解析 FinalShell 配置文件解密密码</title>
+    <meta name="description" content="免费的 FinalShell 密码解密在线工具，支持解析 FinalShell 配置文件，一键解密存储的服务器登录密码和 SSH 私钥。支持 macOS、Windows、Linux 平台的 FinalShell 配置文件解析，纯 PHP 实现，安全可靠。">
+    <meta name="keywords" content="FinalShell, 密码解密, FinalShell密码, FinalShell配置文件, SSH私钥解密, 服务器密码, FinalShell在线工具, FinalShell decoder, FinalShell password decrypter">
+    <meta name="author" content="52nav">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://finalshellpassword.52nav.com/">
+    <meta property="og:title" content="FinalShell 密码解密工具 - 在线解析配置文件解密密码">
+    <meta property="og:description" content="免费的 FinalShell 密码解密在线工具，支持解析 FinalShell 配置文件，一键解密存储的服务器登录密码和 SSH 私钥。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://finalshellpassword.52nav.com/">
+    <script src="https://analytics.52nav.com/tracker.js" data-token="8f65a241dc04d4d7143197e84112ac06ca7fefe6c62af68121319501b5f7cf70" data-endpoint="https://analytics.52nav.com" async></script>
     <style>
         * {
             margin: 0;
@@ -378,11 +388,68 @@ header('Content-Type: text/html; charset=utf-8');
         }
         
         .footer {
-            text-align: center;
             padding: 20px;
+            border-top: 1px solid #eee;
+        }
+        
+        .disclaimer {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .disclaimer h4 {
+            font-size: 14px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .disclaimer p {
+            font-size: 12px;
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 5px;
+        }
+        
+        .disclaimer .warning {
+            color: #dc3545;
+            font-weight: 500;
+        }
+        
+        .github-link {
+            text-align: center;
+            padding: 12px;
+            background: #f6f8fa;
+            border-radius: 8px;
+            margin-bottom: 12px;
+        }
+        
+        .github-link a {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #24292e;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 14px;
+        }
+        
+        .github-link a:hover {
+            color: #0366d6;
+        }
+        
+        .github-link span {
+            display: block;
+            font-size: 12px;
+            color: #666;
+            margin-top: 5px;
+        }
+        
+        .copyright {
+            text-align: center;
             color: #888;
             font-size: 12px;
-            border-top: 1px solid #eee;
         }
         
         /* 模态框 */
@@ -519,7 +586,22 @@ header('Content-Type: text/html; charset=utf-8');
         </div>
         
         <div class="footer">
-            FinalShell 密码解密工具 - 仅供学习交流使用
+            <div class="disclaimer">
+                <h4>免责声明</h4>
+                <p>本工具仅供学习交流使用，使用者需自行承担使用风险。</p>
+                <p>本工具不隶属于 FinalShell 官方，仅用于对本地配置文件进行解析与展示。请勿向 FinalShell 官方反馈任何问题，请勿在 FinalShell 官方社区提及此工具。</p>
+                <p class="warning">本工具仅可用于合法场景（数据备份、安全审计、自用环境迁移）。请勿在未授权的环境中使用。解析后的私钥与密码请妥善保管，避免泄露。</p>
+            </div>
+            <div class="github-link">
+                <a href="https://github.com/52nav/FinalshellPasswordDecoder" target="_blank" rel="noopener noreferrer">
+                    <svg height="16" viewBox="0 0 16 16" width="16" fill="currentColor">
+                        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path>
+                    </svg>
+                    GitHub 开源地址
+                </a>
+                <span>欢迎 Star 和 Fork，也可以自行部署使用</span>
+            </div>
+            <p class="copyright">FinalShell 密码解密工具 - 仅供学习交流使用</p>
         </div>
     </div>
     
